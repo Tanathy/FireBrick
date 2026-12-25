@@ -14,6 +14,7 @@ Developed and vibed by Tanathy, with Roxxy and Claude.
 | --- | --- |
 | Rules | Allow or Block: once, for an hour, until restart or permanently |
 | Scope | Direction, protocol, addresses, ranges, CIDR, ports |
+| Ports | Allow or Block for every program, exceptions per program, conflicts, what each port is for |
 | Network binding | LAN only, or one VPN adapter |
 | Services and Store apps | Same rules as programs |
 | Limits | Data quota per day, week or month, upload limit |
