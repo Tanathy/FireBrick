@@ -26,7 +26,7 @@ Developed and vibed by Tanathy, with Roxxy and Claude.
 | App Sniff | Open connections per program: host name, country, port, traffic |
 | World map | Live view, traceroute |
 | Traffic | History per program and address, imports the one Windows keeps |
-| DNS | Log and cache |
+| DNS | Log, cache, blocking with hosts, adblock and plain domain lists, own domains |
 | Devices | Devices of the LAN with maker and open ports |
 | Wi-Fi | Networks by channel, signal, encryption, estimated distance |
 | Profiles | Export and import as plain text |
@@ -47,6 +47,15 @@ Developed and vibed by Tanathy, with Roxxy and Claude.
 Download [firebrick.exe](https://github.com/Tanathy/FireBrick/raw/main/releases/win-x64/firebrick.exe), put it in a folder and run it. Windows 11, 64-bit, admin rights. Not signed.
 
 [Source code](https://github.com/Tanathy/FireBrick/raw/main/releases/source_code.zip), MIT.
+
+## Third-party data
+
+Optional, downloaded from inside the app.
+
+| Data | Source |
+| --- | --- |
+| Countries and cities | [IP geolocation by DB-IP.com](https://db-ip.com), CC BY 4.0 |
+| Device makers | [IEEE Registration Authority](https://standards-oui.ieee.org) |
 
 ## Donation
 
