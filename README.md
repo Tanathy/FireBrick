@@ -1,39 +1,53 @@
 # FireBrick
 
-An advanced firewall for Windows, written in Rust.
+FireBrick is an advanced firewall for Windows and Linux, written in Rust.
+
+Still experimental. The Linux releases are coming soon.
+
+Developed and vibed by Tanathy, with Roxxy and Claude.
 
 ![Overview](.github/images/overview.png)
 
-**[Download firebrick.exe](https://github.com/Tanathy/FireBrick/raw/main/releases/win-x64/firebrick.exe)** (Windows 11, 64-bit, needs admin rights)
+## Features
 
-Portable, unsigned. Downloads 4 MB of data on first launch.
+| Feature | Description |
+| --- | --- |
+| Rules | Allow or Block: once, for an hour, until restart or permanently |
+| Scope | Direction, protocol, addresses, ranges, CIDR, ports |
+| Network binding | LAN only, or one VPN adapter |
+| Services and Store apps | Same rules as programs |
+| Limits | Data quota per day, week or month, upload limit |
+| Changed programs | Asks again when the exe was replaced |
+| Auto ban | Port scans, brute force, floods |
+| Alerts | ARP spoofing, DNS redirects, changed gateway or DNS server, tampered filters |
+| Stealth | Closed ports stay silent |
+| Lockdown | Blocks everything, can switch off the network adapters |
+| Boot-time filters | Block until the Windows filtering service starts |
+| App Sniff | Open connections per program: host name, country, port, traffic |
+| World map | Live view, traceroute |
+| Traffic | History per program and address, imports the one Windows keeps |
+| DNS | Log and cache |
+| Devices | Devices of the LAN with maker and open ports |
+| Wi-Fi | Networks by channel, signal, encryption, estimated distance |
+| Profiles | Export and import as plain text |
+| Portable | Everything stays next to the exe |
+| Updates | Built in |
+| Languages | English, Hungarian, German, French, Spanish, Italian, Portuguese, Brazilian Portuguese, Dutch, Danish, Swedish, Norwegian, Finnish, Polish, Czech, Slovak, Slovenian, Croatian, Romanian, Bulgarian, Greek, Turkish, Ukrainian, Russian |
 
-<img src=".github/images/ask.png" alt="A new connection" width="300">
+## Gallery
 
-Rules can expire after an hour or at the next restart, and can be tied to one address, the LAN or a VPN adapter.
+| | |
+| --- | --- |
+| ![Programs](.github/images/programs.png)<br>Programs | ![World map](.github/images/map.png)<br>World map |
+| ![App Sniff](.github/images/sniff.png)<br>App Sniff | ![Traffic](.github/images/traffic.png)<br>Traffic |
+| ![Auto Protection](.github/images/auto.png)<br>Auto Protection | ![New connection](.github/images/ask.png)<br>New connection |
 
-![Programs](.github/images/programs.png)
+## Download
 
-Ports, protocols, addresses, data quotas and upload limits are set per program. Lockdown blocks everything except loopback.
+Download [firebrick.exe](https://github.com/Tanathy/FireBrick/raw/main/releases/win-x64/firebrick.exe), put it in a folder and run it. Windows 11, 64-bit, admin rights. Not signed.
 
-![App Sniff](.github/images/sniff.png)
+[Source code](https://github.com/Tanathy/FireBrick/raw/main/releases/source_code.zip), MIT.
 
-Open connections with host names and countries, also on a map with traceroute:
+## Donation
 
-![World Map](.github/images/map.png)
-
-Traffic history per program:
-
-![Traffic](.github/images/traffic.png)
-
-Port scans and password guessing get the address banned. ARP poisoning and forged DNS replies raise an alert.
-
-![Auto Protection](.github/images/auto.png)
-
-LAN device list, Wi-Fi channel map, DNS log and cache, 24 languages (mostly machine translated).
-
-Built on the Windows Filtering Platform, no driver. Windows Firewall is off while FireBrick is on.
-
-Source: [source_code.zip](https://github.com/Tanathy/FireBrick/raw/main/releases/source_code.zip)
-
-[MIT](LICENSE). Made by Tanathy, with Roxxy and Claude. [Ko-fi](https://ko-fi.com/tanathy)
+FireBrick is free. If you find it useful, you can support its development on [Ko-fi](https://ko-fi.com/tanathy).
