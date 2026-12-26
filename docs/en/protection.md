@@ -38,13 +38,13 @@ If more programs are waiting, their number is in the top right corner. For the f
 
 With *Changed program check* on, the window comes back for an allowed program whose file was replaced by one from another signer. It shows both signers.
 
-It comes back as well when an allowed program was started by one that has no business with it, Word starting PowerShell for example. The permit is held back while that copy runs, for every other running copy too. The pairs are in `data\parents.txt`. A start is noticed within a few hundredths of a second, a very quick connection can get out before that.
+It comes back as well when an allowed program was started by one that has no business with it, Word starting PowerShell for example. The permit is held back while that copy runs, for every other running copy too. The pairs are in `data\definitions\parents.txt`. A start is noticed within a few hundredths of a second, a very quick connection can get out before that.
 
 ## Game mode
 
 No questions while a game covers the screen. The game, what it starts, the programs in its folder and the usual launchers and anti-cheat helpers get out until it ends. Any other new program stays blocked. After the game a window lists both, and you can make rules from it.
 
-A game is recognised by its folder (Steam, Epic, Xbox and the like), by the launcher that started it, or by the files of its engine. The lists are in `data\games.txt`. Only on Windows.
+A game is recognised by its folder (Steam, Epic, Xbox and the like), by the launcher that started it, or by the files of its engine. The lists are in `data\definitions\games.txt`. Only on Windows.
 
 ## Programs
 
@@ -96,6 +96,25 @@ Addresses of the local network are never banned by themselves, they only appear 
 **Allow** puts an address on the whitelist: it is not watched any more. It does not open ports for it, that takes a rule. A device with a `.local` name shows up here as *mDNS device*; allow it and the name works.
 
 **Trace** draws the route to the address on the map.
+
+### Lists
+
+![Lists](../images/lists.png)
+
+Published lists of addresses, all off at first. The license opens before the first download.
+
+| | By itself | |
+| --- | --- | --- |
+| FireHOL Level 1 | both ways | criminal networks, the most active attackers of the last days |
+| CyberCrime Tracker | both ways | servers that control infected PCs |
+| FireHOL Level 2 | in | attackers of the last 48 hours |
+| FireHOL Level 3 | in | the last 30 days, with more false alarms |
+| StopForumSpam | in | forum spammers |
+| Tor exits | in | exits of the Tor network |
+
+*Direction* sets which way a list blocks. *When listed* is what happens then: *Block* does it without a word, *Ask* keeps the address blocked too, but brings the question window, for a program that is allowed as well. *Refresh* is once a day or once a week, one list at a time.
+
+An address stays for 10 days after it was last on the list. A list goes before every rule of a program. **Allow** on an address takes it off all of them. Addresses of the local network are left out. IPv4 only, the sources have nothing else.
 
 ## Ports
 

@@ -1,5 +1,13 @@
 # Release notes
 
+## 0.90b
+
+2026-12-26
+
+- Address lists in Auto Protection: FireHOL, CyberCrime Tracker, StopForumSpam, Tor exits. Each can block or ask, in, out or both ways, updated daily or weekly.
+- The `data` folder is sorted into subfolders. The first start moves the old files.
+- The daily text logs went from beside the exe to `data\logs`, and *Remove FireBrick* takes them too.
+
 ## 0.90a
 
 2026-12-26

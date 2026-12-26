@@ -109,11 +109,11 @@ Magától egyik sem töltődik le. Előbb a licenc nyílik meg, és a **Letölt�
 | | Alapérték | |
 | --- | --- | --- |
 | Napló megőrzése (nap) | 7 | 1 és 365 között |
-| Naplófájlok írása | Ki | napi szövegfájl is készül a `logs` mappában |
+| Naplófájlok írása | Ki | napi szövegfájl is készül a `data\logs` mappában |
 
 ### Profil és eltávolítás
 
-Az **Exportálás** szövegfájlba menti a szabályokat, a beállításokat, a kvótákat, a DNS-listákat és az engedélyezett címeket, az **Importálás** hozzáadja őket a meglévőkhöz, az egyezőket felülírja. A lejáró szabályok kimaradnak.
+Az **Exportálás** szövegfájlba menti a szabályokat, a beállításokat, a kvótákat, a DNS-listákat, a címlistákat és az engedélyezett címeket, az **Importálás** hozzáadja őket a meglévőkhöz, az egyezőket felülírja. A lejáró szabályok kimaradnak.
 
 ```
 block_outbound=1
@@ -127,7 +127,7 @@ except	allow	C:\Tools\nas.exe
 
 Az oszlopokat tabulátor választja el: művelet, irány, program, utána szükség szerint protokoll, címek és portok. Az értelmetlen sort kihagyja.
 
-A **FireBrick eltávolítása...** törli a szűrőket, az indítófeladatot és az egész `data` mappát, a szabályokkal együtt. Az exe és a `logs` megmarad.
+A **FireBrick eltávolítása...** törli a szűrőket, az indítófeladatot és az egész `data` mappát, a szabályokkal együtt. Az exe megmarad.
 
 ### DNS-gyorsítótár
 

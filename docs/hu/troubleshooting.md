@@ -61,7 +61,7 @@ Enable-NetAdapter -Name "Ethernet"
 
 ## A FireBrick váratlanul leállt
 
-A szűrői eltűntek, és amíg újra nem indítod, a Windows tűzfala védi a gépet. A `data\exit.log` fájlban ott az idő és a kilépési kód. Nyiss egy [hibajegyet](https://github.com/Tanathy/FireBrick/issues) ezzel a sorral.
+A szűrői eltűntek, és amíg újra nem indítod, a Windows tűzfala védi a gépet. A `data\logs\exit.log` fájlban ott az idő és a kilépési kód. Nyiss egy [hibajegyet](https://github.com/Tanathy/FireBrick/issues) ezzel a sorral.
 
 ## „Szabályvédelem” és „Hálózati figyelmeztetés”
 

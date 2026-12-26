@@ -37,12 +37,13 @@ A legerősebbtől lefelé:
 
 1. az automatikus védelem által vagy kézzel kitiltott cím
 2. a fent felsorolt nyitott forgalom; a DNS enged az 53-as portot tiltó portszabálynak
-3. a portszabály kivétele
-4. a tiltó portszabály
-5. egy program szabálya, ha címre vagy portra szűkül
-6. egy program szűkítés nélküli szabálya
-7. a minden programra szóló szabály és az engedélyező portszabály
-8. az alap: kifelé tilt, befelé tilt
+3. egy címlistán lévő cím
+4. a portszabály kivétele
+5. a tiltó portszabály
+6. egy program szabálya, ha címre vagy portra szűkül
+7. egy program szűkítés nélküli szabálya
+8. a minden programra szóló szabály és az engedélyező portszabály
+9. az alap: kifelé tilt, befelé tilt
 
 Azonos szinten a tiltás nyer. A VPN-adapterhez vagy a helyi hálózathoz kötött program ezt semmivel nem kerülheti meg, DNS-sel sem.
 
@@ -57,11 +58,14 @@ Minden az exe mellett van.
 | | |
 | --- | --- |
 | `data\firebrick.db` | szabályok, beállítások, statisztika, napló |
-| `data\exit.log` | mikor állt le a FireBrick, milyen kilépési kóddal |
+| `data\logs` | mikor állt le a FireBrick, milyen kilépési kóddal (`exit.log`); napi szöveges naplók, ha bekapcsoltad |
 | `data\langs`, `data\themes`, `data\sounds` | sima fájlok, sajátot is tehetsz ide |
 | `data\countries`, `data\cities` | GeoIP-adat, ha letöltötted |
-| `data\dnslists` | a DNS tiltólistái |
-| `logs` | napi szöveges naplók, ha bekapcsoltad |
+| `data\dnslists`, `data\iplists` | a DNS tiltólistái és a címlisták |
+| `data\definitions`, `data\ports`, `data\licenses` | a FireBrick saját adatai; ha hiányoznak, újra letölti őket. Az eszközgyártók is itt vannak, ha letöltötted |
+| `data\cache` | ikonokból készült képek, törölhető |
+
+Menteni csak a `firebrick.db`-t és a saját fájljaidat érdemes.
 
 Költöztetéshez lépj ki, és vidd át az egész mappát. Ha a rendszerrel indul, nyisd meg egyszer az új helyéről, és az indítófeladat követi.
 

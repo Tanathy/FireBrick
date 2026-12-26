@@ -109,11 +109,11 @@ None of these comes by itself. The license opens first, and **Download** works o
 | | Default | |
 | --- | --- | --- |
 | Keep log (days) | 7 | 1 to 365 |
-| Write log files | Off | daily text files in `logs` as well |
+| Write log files | Off | daily text files in `data\logs` as well |
 
 ### Profile and removal
 
-**Export** saves the rules, the settings, the quotas, the DNS lists and the allowed addresses to a text file, **Import** adds them to the present ones and overwrites the ones that match. Rules with an expiry are left out.
+**Export** saves the rules, the settings, the quotas, the DNS lists, the address lists and the allowed addresses to a text file, **Import** adds them to the present ones and overwrites the ones that match. Rules with an expiry are left out.
 
 ```
 block_outbound=1
@@ -127,7 +127,7 @@ except	allow	C:\Tools\nas.exe
 
 The columns are separated by tabs: action, direction, program, then protocol, addresses and ports if needed. A line that makes no sense is skipped.
 
-**Remove FireBrick...** deletes the filters, the startup task and the whole `data` folder, rules included. The exe and `logs` remain.
+**Remove FireBrick...** deletes the filters, the startup task and the whole `data` folder, rules included. The exe remains.
 
 ### DNS cache
 

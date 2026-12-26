@@ -38,13 +38,13 @@ Ha több program is vár, a számuk a jobb felső sarokban van. A megnyílás ut
 
 Ha a *Megváltozott program ellenőrzése* be van kapcsolva, az ablak egy már engedélyezett programnál is előjön, ha a fájlját más aláírójúra cserélték. Mindkét aláírót kiírja.
 
-Akkor is előjön, ha egy engedélyezett programot olyan indított el, amelyiknek nincs vele dolga, például a Word a PowerShellt. Az engedély fel van függesztve, amíg az a példány fut, a program többi futó példányára is. A párok a `data\parents.txt` fájlban vannak. Az indítást néhány századmásodperc alatt veszi észre, egy nagyon gyors kapcsolat addig kijuthat.
+Akkor is előjön, ha egy engedélyezett programot olyan indított el, amelyiknek nincs vele dolga, például a Word a PowerShellt. Az engedély fel van függesztve, amíg az a példány fut, a program többi futó példányára is. A párok a `data\definitions\parents.txt` fájlban vannak. Az indítást néhány századmásodperc alatt veszi észre, egy nagyon gyors kapcsolat addig kijuthat.
 
 ## Játék mód
 
 Nincs kérdés, amíg egy játék kitölti a képernyőt. A játék, amit elindít, a mappájában lévő programok, valamint az ismert indítók és csalás elleni segédek a végéig kijutnak. Minden más új program tiltva marad. A játék után egy ablak sorolja fel mindkettőt, és ott szabály is készíthető belőlük.
 
-A játékot a mappájáról (Steam, Epic, Xbox és hasonlók), az indítójáról vagy a motorja fájljairól ismeri fel. A listák a `data\games.txt` fájlban vannak. Csak Windowson működik.
+A játékot a mappájáról (Steam, Epic, Xbox és hasonlók), az indítójáról vagy a motorja fájljairól ismeri fel. A listák a `data\definitions\games.txt` fájlban vannak. Csak Windowson működik.
 
 ## Programok
 
@@ -96,6 +96,25 @@ A helyi hálózat címeit magától soha nem tiltja, azok csak megjelennek az *�
 Az **Engedélyez** fehérlistára teszi a címet, onnantól nem figyeli. Portot ez nem nyit neki, ahhoz szabály kell. A `.local` nevű eszközök *mDNS-eszköz* néven tűnnek fel itt; ha engedélyezed, a nevük is működik.
 
 Az **Útvonal** (Trace) a térképen kirajzolja az utat a címig.
+
+### Listák
+
+![Listák](../images/lists.png)
+
+Mások által közzétett címlisták, alapból mind ki van kapcsolva. Az első letöltés előtt a licenc nyílik meg.
+
+| | Alapból | |
+| --- | --- | --- |
+| FireHOL Level 1 | mindkét irány | bűnözői hálózatok, az utóbbi napok legaktívabb támadói |
+| CyberCrime Tracker | mindkét irány | fertőzött gépeket irányító szerverek |
+| FireHOL Level 2 | be | az elmúlt 48 óra támadói |
+| FireHOL Level 3 | be | az elmúlt 30 nap, több téves riasztással |
+| StopForumSpam | be | fórumspammerek |
+| Tor-kilépők | be | a Tor-hálózat kilépőpontjai |
+
+Az *Irány* mondja meg, merre tilt a lista. A *Ha listán van* azt, hogy mi történjen: a *Tilt* szó nélkül tilt, a *Kérdez* szintén tiltva tartja a címet, de feldobja a kérdező ablakot, engedélyezett programnál is. A frissítés naponta vagy hetente jön, egyszerre egy lista.
+
+Egy cím még 10 napig marad, miután utoljára a listán volt. A lista minden programszabályt megelőz. Egy címre adott **Engedélyez** mindegyikről leveszi. A helyi hálózat címei kimaradnak. Csak IPv4, a forrásokban nincs más.
 
 ## Portok
 

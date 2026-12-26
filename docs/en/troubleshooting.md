@@ -61,7 +61,7 @@ Enable-NetAdapter -Name "Ethernet"
 
 ## FireBrick stopped unexpectedly
 
-Its filters are gone and Windows Firewall protects the PC until you restart it. `data\exit.log` has the time and the exit code. Please open an [issue](https://github.com/Tanathy/FireBrick/issues) with that line.
+Its filters are gone and Windows Firewall protects the PC until you restart it. `data\logs\exit.log` has the time and the exit code. Please open an [issue](https://github.com/Tanathy/FireBrick/issues) with that line.
 
 ## "Rule protection" and "Network warning"
 

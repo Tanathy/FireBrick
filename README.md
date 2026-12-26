@@ -22,6 +22,7 @@ Developed and vibed by Tanathy, with Roxxy and Claude.
 | Odd starts | Holds a permit back when the wrong program started the tool, Word starting PowerShell for example |
 | Game mode | No questions during a full-screen game, a summary after it |
 | Auto ban | Port scans, brute force, floods |
+| Address lists | FireHOL, CyberCrime Tracker, StopForumSpam, Tor exits: block or ask, in, out or both |
 | Alerts | ARP spoofing, DNS redirects, changed gateway or DNS server, tampered filters |
 | Detection | Phone-home connections, unusual uploads, DNS tunnels, failed sign-ins |
 | Stealth | Closed ports stay silent |
@@ -72,6 +73,7 @@ Optional, downloaded from inside the app.
 | --- | --- |
 | Countries and cities | [IP geolocation by DB-IP.com](https://db-ip.com), CC BY 4.0 |
 | Device makers | [IEEE Registration Authority](https://standards-oui.ieee.org) |
+| Address lists | [FireHOL](https://iplists.firehol.org) |
 
 ## Donation
 

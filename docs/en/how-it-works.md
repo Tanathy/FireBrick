@@ -37,12 +37,13 @@ From the strongest down:
 
 1. an address banned by Auto Protection or by hand
 2. the open traffic listed above; DNS gives way to a port rule that blocks port 53
-3. an exception of a port rule
-4. a port rule that blocks
-5. a rule of a program for certain addresses or ports
-6. the rule of a program without such limits
-7. a rule for every program, and a port rule that allows
-8. the defaults: block out, block in
+3. an address on a block list
+4. an exception of a port rule
+5. a port rule that blocks
+6. a rule of a program for certain addresses or ports
+7. the rule of a program without such limits
+8. a rule for every program, and a port rule that allows
+9. the defaults: block out, block in
 
 Between two rules on the same level the block wins. A program bound to a VPN adapter or to the LAN never gets around that, not even for DNS.
 
@@ -57,11 +58,14 @@ Everything is beside the exe.
 | | |
 | --- | --- |
 | `data\firebrick.db` | rules, settings, statistics, log |
-| `data\exit.log` | when FireBrick stopped and with what exit code |
+| `data\logs` | when FireBrick stopped and with what exit code (`exit.log`); daily text logs, if switched on |
 | `data\langs`, `data\themes`, `data\sounds` | plain files, your own can go here too |
 | `data\countries`, `data\cities` | GeoIP data, if downloaded |
-| `data\dnslists` | the DNS block lists |
-| `logs` | daily text logs, if switched on |
+| `data\dnslists`, `data\iplists` | the DNS block lists and the address lists |
+| `data\definitions`, `data\ports`, `data\licenses` | what comes with FireBrick; fetched again if missing. The device makers are here too, if downloaded |
+| `data\cache` | pictures made from icons, can be deleted |
+
+Only `firebrick.db` and your own files are worth a backup.
 
 To move FireBrick, exit and move the whole folder. If it starts with the system, open it once from the new place and the startup task follows.
 
