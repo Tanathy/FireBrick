@@ -2,7 +2,7 @@
 
 FireBrick is an advanced firewall for Windows and Linux, written in Rust.
 
-Still experimental. The Linux releases are coming soon.
+Still experimental, the Linux version even more so.
 
 Developed and vibed by Tanathy, with Roxxy and Claude.
 
@@ -53,6 +53,14 @@ Developed and vibed by Tanathy, with Roxxy and Claude.
 ## Download
 
 Download [firebrick.exe](https://github.com/Tanathy/FireBrick/raw/main/releases/win-x64/firebrick.exe), put it in a folder and run it. Windows 11, 64-bit, admin rights. Not signed.
+
+Ubuntu and Debian, 64-bit, glibc 2.31 or newer: [firebrick_amd64.deb](https://github.com/Tanathy/FireBrick/raw/main/releases/linux-x64/firebrick_amd64.deb) or [firebrick_arm64.deb](https://github.com/Tanathy/FireBrick/raw/main/releases/linux-arm64/firebrick_arm64.deb).
+
+```sh
+sudo apt install ./firebrick_amd64.deb
+```
+
+The arm64 package has never run on a real machine. No game mode on Linux. [More on the Linux version](docs/en/how-it-works.md#linux)
 
 [Source code](https://github.com/Tanathy/FireBrick/raw/main/releases/source_code.zip), MIT.
 

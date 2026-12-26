@@ -64,3 +64,32 @@ Minden az exe mellett van.
 | `logs` | napi szöveges naplók, ha bekapcsoltad |
 
 Költöztetéshez lépj ki, és vidd át az egész mappát. Ha a rendszerrel indul, nyisd meg egyszer az új helyéről, és az indítófeladat követi.
+
+## Linux
+
+Ubuntu és Debian, 64 bit. A csomag egy systemd-szolgáltatást telepít, a `firebrick.service`-t: ez rootként fut, és mindent ez végez, az ablak csak megmutatja. Az ablakot a `sudo` csoport tagjai jelszó nélkül megnyithatják, más nem.
+
+```sh
+sudo apt install ./firebrick_amd64.deb
+```
+
+A szűrés az nftables és az NFQUEUE dolga, saját táblákban. A többi tűzfal marad, ahogy volt, és egy csomagnak mindegyiken át kell jutnia. A szolgáltatás leállásakor a táblák eltűnnek.
+
+Ha a *Bejövő tiltása alapból* be van kapcsolva, a más gépről jövő SSH-hoz is szabály kell. Olyan gépen, amelyet csak így érsz el, ezt a bekapcsolás előtt vedd fel.
+
+Amíg nincs nyitott ablak, kérdés sincs, az új program tiltva marad.
+
+| | |
+| --- | --- |
+| `/var/lib/firebrick` | szabályok, beállítások, statisztika, napló, letöltött adatok |
+| `/usr/share/firebrick` | nyelvek, témák, hangok, szótárak |
+
+Linuxon nincs: játék mód, sikertelen bejelentkezések, rendszerindítási védelem, a rendszer saját forgalmi előzményei.
+
+Ha nincs hálózat, és az ablak sem segít:
+
+```sh
+sudo systemctl stop firebrick
+```
+
+A `sudo apt remove firebrick` meghagyja a szabályokat és a beállításokat, a `sudo apt purge firebrick` törli őket.

@@ -4,6 +4,7 @@
 
 2026-12-26
 
+- First Linux packages, experimental: Ubuntu and Debian, amd64 and arm64. The arm64 one is untested.
 - Game mode: no questions while a game covers the screen. The game and what belongs to it get out, everything else new stays blocked, and a window sums it up afterwards.
 - A permit is held back when the wrong program started the tool, Word starting PowerShell for example. FireBrick asks again for that run.
 - Domain names in a rule: `www.example.com`, `*.example.com`.

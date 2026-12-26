@@ -64,3 +64,32 @@ Everything is beside the exe.
 | `logs` | daily text logs, if switched on |
 
 To move FireBrick, exit and move the whole folder. If it starts with the system, open it once from the new place and the startup task follows.
+
+## Linux
+
+Ubuntu and Debian, 64-bit. The package brings a systemd service, `firebrick.service`, which runs as root and does everything; the window only shows it. Members of the `sudo` group can open the window without a password, nobody else can.
+
+```sh
+sudo apt install ./firebrick_amd64.deb
+```
+
+Filtering goes through nftables and NFQUEUE, in tables of its own. Other firewalls stay as they are, and a packet needs the yes of each. The tables go when the service stops.
+
+With *Block inbound by default* on, SSH from another machine needs a rule too. Make it before switching on a machine you only reach that way.
+
+While no window is open there are no questions, a new program stays blocked.
+
+| | |
+| --- | --- |
+| `/var/lib/firebrick` | rules, settings, statistics, log, downloaded data |
+| `/usr/share/firebrick` | languages, themes, sounds, dictionaries |
+
+Missing on Linux: game mode, failed sign-ins, boot-time protection, the traffic history of the system.
+
+No network, and the window does not help:
+
+```sh
+sudo systemctl stop firebrick
+```
+
+`sudo apt remove firebrick` keeps the rules and settings, `sudo apt purge firebrick` deletes them.
