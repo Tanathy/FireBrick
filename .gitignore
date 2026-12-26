@@ -2,5 +2,7 @@
 !/.gitignore
 !/.github/
 !/README.md
+!/RELEASE_NOTES.md
 !/LICENSE
+!/docs/
 !/releases/

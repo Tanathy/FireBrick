@@ -1,0 +1,66 @@
+# How it works
+
+[Contents](README.md) · [Protection](protection.md) · [Magyarul](../hu/how-it-works.md)
+
+## First start
+
+`firebrick.exe` is the only file to download. Put it in a folder where it can stay: it makes a `data` folder beside itself and fetches the languages, themes, sounds, licenses and dictionaries into it from GitHub.
+
+At every start it closes its files to programs without administrator rights: the `data` folder and the exe, and the whole folder when nothing else is in it. Copying a theme of your own there asks for administrator rights after that.
+
+![First start](../images/first-start.png)
+
+It needs administrator rights. Filtering is off until you press **On** on the Overview page.
+
+## Filtering
+
+FireBrick adds its rules straight to the Windows Filtering Platform, the layer Windows Firewall itself is built on. There is no driver.
+
+The filters live as long as the process does. Exit, crash, End task: they are gone the same moment, all of them. FireBrick leaves no permanent filter in Windows, except the boot-time ones if you turn those on in the settings.
+
+Windows Firewall is switched off while FireBrick filters and *Block inbound by default* is on, so that the two do not ask and block on top of each other. Its previous state is saved for each profile and comes back when filtering stops, when FireBrick exits, and after a crash. A second, tiny `firebrick.exe` process looks after that last case. It also shows a window if the main one died.
+
+## What stays open
+
+These pass without any rule:
+
+- loopback, so the programs of the PC can talk to each other
+- DHCP, or there would be no IP address
+- DNS queries of Windows' own resolver, and of any program to the DNS servers this PC is set to use; port 53 to any other address needs a rule
+- outgoing ping and traceroute
+
+Incoming ping gets no answer, and neither does a closed port.
+
+## Which rule wins
+
+From the strongest down:
+
+1. an address banned by Auto Protection or by hand
+2. the open traffic listed above; DNS gives way to a port rule that blocks port 53
+3. an exception of a port rule
+4. a port rule that blocks
+5. a rule of a program for certain addresses or ports
+6. the rule of a program without such limits
+7. a rule for every program, and a port rule that allows
+8. the defaults: block out, block in
+
+Between two rules on the same level the block wins. A program bound to a VPN adapter or to the LAN never gets around that, not even for DNS.
+
+## Closing and exiting
+
+The X only hides the window, filtering goes on from the tray. **Exit** is in the menu of the tray icon, together with switching the filtering, Lockdown and the update check. The colour of the icon tells the state: green flame when it filters, red without a flame when it does not.
+
+## Files
+
+Everything is beside the exe.
+
+| | |
+| --- | --- |
+| `data\firebrick.db` | rules, settings, statistics, log |
+| `data\exit.log` | when FireBrick stopped and with what exit code |
+| `data\langs`, `data\themes`, `data\sounds` | plain files, your own can go here too |
+| `data\countries`, `data\cities` | GeoIP data, if downloaded |
+| `data\dnslists` | the DNS block lists |
+| `logs` | daily text logs, if switched on |
+
+To move FireBrick, exit and move the whole folder. If it starts with the system, open it once from the new place and the startup task follows.

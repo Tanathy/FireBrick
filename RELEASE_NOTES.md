@@ -1,0 +1,34 @@
+# Release notes
+
+## 0.90a
+
+2026-12-26
+
+- Game mode: no questions while a game covers the screen. The game and what belongs to it get out, everything else new stays blocked, and a window sums it up afterwards.
+- A permit is held back when the wrong program started the tool, Word starting PowerShell for example. FireBrick asks again for that run.
+- Domain names in a rule: `www.example.com`, `*.example.com`.
+- Rules for home or public networks only. A new network is public.
+- Export and import carry the settings too.
+- Detection, on a new Settings tab: phone-home connections, unusual uploads, DNS tunnels and made-up domains, failed sign-ins from the Security log.
+- Block for local name lookups (LLMNR, NetBIOS, mDNS).
+- Ports: a *Reachable* tab with what other machines get to under the present rules.
+- Documentation in English and Hungarian.
+- Less processor time while idle.
+
+## 0.89c
+
+2026-12-26
+
+- Ports page: Allow or Block for every program, exceptions per program, conflicts, and a dictionary of what each port is for.
+
+## 0.89b
+
+2026-12-25
+
+- DNS blocking with hosts, adblock and plain domain lists, and domains of your own.
+
+## 0.89a
+
+2026-12-25
+
+First public version.

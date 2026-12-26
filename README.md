@@ -13,14 +13,17 @@ Developed and vibed by Tanathy, with Roxxy and Claude.
 | Feature | Description |
 | --- | --- |
 | Rules | Allow or Block: once, for an hour, until restart or permanently |
-| Scope | Direction, protocol, addresses, ranges, CIDR, ports |
-| Ports | Allow or Block for every program, exceptions per program, conflicts, what each port is for |
-| Network binding | LAN only, or one VPN adapter |
+| Scope | Direction, protocol, addresses, domain names, ranges, CIDR, ports |
+| Ports | Allow or Block for every program, exceptions per program, conflicts, what each port is for, what other machines can reach |
+| Network binding | LAN only, or one VPN adapter; rules for home or public networks only |
 | Services and Store apps | Same rules as programs |
 | Limits | Data quota per day, week or month, upload limit |
 | Changed programs | Asks again when the exe was replaced |
+| Odd starts | Holds a permit back when the wrong program started the tool, Word starting PowerShell for example |
+| Game mode | No questions during a full-screen game, a summary after it |
 | Auto ban | Port scans, brute force, floods |
 | Alerts | ARP spoofing, DNS redirects, changed gateway or DNS server, tampered filters |
+| Detection | Phone-home connections, unusual uploads, DNS tunnels, failed sign-ins |
 | Stealth | Closed ports stay silent |
 | Lockdown | Blocks everything, can switch off the network adapters |
 | Boot-time filters | Block until the Windows filtering service starts |
@@ -42,6 +45,10 @@ Developed and vibed by Tanathy, with Roxxy and Claude.
 | ![Programs](.github/images/programs.png)<br>Programs | ![World map](.github/images/map.png)<br>World map |
 | ![App Sniff](.github/images/sniff.png)<br>App Sniff | ![Traffic](.github/images/traffic.png)<br>Traffic |
 | ![Auto Protection](.github/images/auto.png)<br>Auto Protection | ![New connection](.github/images/ask.png)<br>New connection |
+
+## Documentation
+
+[English](docs/en/README.md) · [Magyar](docs/hu/README.md) · [Release notes](RELEASE_NOTES.md)
 
 ## Download
 
