@@ -1,5 +1,11 @@
 # Release notes
 
+## 0.90c
+
+2026-12-27
+
+- World Map left open kept a whole processor core busy after the window was closed to the tray. A hidden or minimized window now draws nothing, and its page stops polling until it is opened again.
+
 ## 0.90b
 
 2026-12-26
