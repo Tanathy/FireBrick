@@ -1,5 +1,12 @@
 # Release notes
 
+## 0.90f
+
+2026-12-30
+
+- Windows: FireBrick asks for administrator rights when it is started by hand too. Without them it ran but could set no filter.
+- The "Filtering on, but no block prompts" notification no longer appears when no filter is in force.
+
 ## 0.90e
 
 2026-12-30
