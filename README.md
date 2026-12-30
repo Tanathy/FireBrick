@@ -77,4 +77,6 @@ Optional, downloaded from inside the app.
 
 ## Donation
 
-FireBrick is free. If you find it useful, you can support its development on [Ko-fi](https://ko-fi.com/tanathy).
+If you like my work and it was of use to you, you can buy me a coffee.
+
+[<img src=".github/images/kofi.png" width="48" alt="Ko-fi">](https://ko-fi.com/tanathy)

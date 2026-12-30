@@ -1,2 +1,2 @@
-version 0.90c
-63df127e266d5143b7987e619e6a259f30fbb831637b875345756b2ea6ea1266 9469604 firebrick_amd64.deb
+version 0.90d
+106ba71828688ebea709af84be406c691fffabcdbacf240fbc911ebfcbe8dc35 8751800 firebrick_amd64.deb

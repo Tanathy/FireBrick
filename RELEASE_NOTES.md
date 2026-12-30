@@ -1,5 +1,11 @@
 # Release notes
 
+## 0.90d
+
+2026-12-30
+
+- The Ko-fi button moved from the header of the About page to its text, with the cup on it.
+
 ## 0.90c
 
 2026-12-27
