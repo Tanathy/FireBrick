@@ -77,6 +77,6 @@ Optional, downloaded from inside the app.
 
 ## Donation
 
-If you like my work and it was of use to you, you can buy me a coffee.
+If you liked the program and a feature or two was useful to you, consider buying me a coffee. It would mean a lot to me.
 
 [<img src=".github/images/kofi.png" width="48" alt="Ko-fi">](https://ko-fi.com/tanathy)
